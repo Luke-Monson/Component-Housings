@@ -1,2 +1,2 @@
 # Component-Housings
-All of my component housings
+A monorepo for all of my component housings

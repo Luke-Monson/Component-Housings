@@ -1,12 +1,10 @@
-# gitignore file for a SolidWorks project
-
 # SolidWorks temporary files
 ~$*.sldprt
 ~$*.sldasm
 ~$*.slddrw
 ~$*.sld
 
-# For systems with case-sensitive (SolidWorks uses both)
+# For systems with case-sensitive 
 ~$*.SLDPRT
 ~$*.SLDASM
 ~$*.SLDDRW
@@ -16,5 +14,4 @@
 *.bak
 *.swbak
 
-# Cache of simulation results
-/simulation_results/
+
